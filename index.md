@@ -1,6 +1,6 @@
 # Privacy Policy for 2048 Mania
 
-Effective date: June 24, 2026
+Effective date: July 22, 2026
 
 2048 Mania is developed by Ernest Nguyen. This policy explains what information the game uses, how it is stored, and which third-party services may process information when you use the game.
 
@@ -13,6 +13,7 @@ Contact: Ernest Nguyen -- [ErnestNguyen@proton.me]
 - saved game boards, scores, levels, and game state;
 - local high scores and puzzle progress;
 - puzzle best-move records;
+- analytics counters such as campaign attempts, the highest tile reached, and the last-use date;
 - dark mode preference;
 - records of scores already uploaded to online leaderboards; and
 - cached puzzle level data downloaded for game content updates.
@@ -23,7 +24,15 @@ Because Android backup is enabled for the app, your device or Google account set
 
 ## Network Access and Third-Party Services
 
-2048 Mania uses internet access for ads, optional online leaderboards, and puzzle content updates.
+2048 Mania uses internet access for analytics, ads, optional online leaderboards, and puzzle content updates.
+
+### Google Firebase Analytics
+
+2048 Mania uses Google Firebase Analytics to understand how the game is used and to improve gameplay, progression, tutorials, stability, and advertising placement. The game sends gameplay and engagement events such as campaign level starts, retries and clears; scores and periodic score snapshots; active gameplay duration; tutorial progress or skipping; new highest tiles; daily streaks; ad impressions; selected Mania characters; power-up usage counts; and the number of days between app uses.
+
+Firebase may also automatically process app and device information, including app version, device model, operating-system version, approximate region derived from IP address, app instance identifiers, session information, and diagnostic information. The custom analytics events do not include your name, email address, precise location, board contents, Google Play Games identity, or advertising ID as an event parameter. Information sent to Firebase is encrypted in transit and is processed by Google under Google's terms and privacy policy.
+
+You can limit analytics collection through applicable Android and Google privacy controls, clear the app's data to reset its local analytics counters and app instance, or uninstall the app. Aggregate analytics already processed by Google may be retained according to the configured Firebase retention settings and Google's policies.
 
 ### Google Mobile Ads / AdMob
 
@@ -53,6 +62,7 @@ This data is used purely for app functionality (displaying scores). We do not st
 2048 Mania uses information for these purposes:
 
 - to save and restore gameplay;
+- to measure gameplay engagement and improve game balance, tutorials, progression, and features;
 - to show local scores and puzzle progress;
 - to submit scores to Google Play Games leaderboards if you choose to connect;
 - to show ads and grant rewarded-ad benefits;
@@ -61,7 +71,7 @@ This data is used purely for app functionality (displaying scores). We do not st
 
 ## Data Sharing and Deletion
 
-2048 Mania does not sell your personal information. Information may be processed by third-party services used by the app, including Google Mobile Ads, Google Play Games Services, and the CDN used for puzzle level updates. These services process information under their own privacy policies and terms.
+2048 Mania does not sell your personal information. Information may be processed by third-party services used by the app, including Google Firebase Analytics, Google Mobile Ads, Google Play Games Services, and the CDN used for puzzle level updates. These services process information under their own privacy policies and terms.
 
 ### Data Deletion Requests
 Because 2048 Mania does not store your personal data or Google Play Games profile data on private developer servers, we do not maintain a database from which to delete your records. To delete your game data, you can clear the app's cache/data in your Android settings, or disconnect 2048 Mania from your Google Play Games account settings. If you have any questions about data removal, you can contact the developer at the email listed below.
@@ -82,6 +92,7 @@ You can:
 - play without signing in to Google Play Games;
 - manage or disconnect Google Play Games through Google Play Games or your Google account settings;
 - reset or delete your Android advertising ID in Android settings;
+- use applicable Android and Google privacy controls to limit analytics and advertising data processing;
 - clear 2048 Mania's local data in Android app settings;
 - uninstall the app to remove local app data from your device; and
 - contact the developer about privacy questions or requests.
